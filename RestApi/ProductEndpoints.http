@@ -1,0 +1,28 @@
+### Criar uma tarefa de importação em massa de produtos
+POST https://localhost:5001/api/products/bulk-import
+Content-Type: application/json
+
+[
+  {
+    "id": "123",
+    "name": "iPhone 15",
+    "brand": "Apple",
+    "category": "Electronics",
+    "sellerName": "TechStore"
+  },
+  {
+    "id": "456",
+    "name": "Galaxy S24",
+    "brand": "Samsung",
+    "category": "Electronics",
+    "sellerName": "MobileShop"
+  }
+]
+
+### Consultar status de uma tarefa específica
+GET https://localhost:5001/api/products/bulk-import/{{taskId}}
+
+### Listar todas as tarefas pendentes
+GET https://localhost:5001/api/products/bulk-import?limit=10
+
+

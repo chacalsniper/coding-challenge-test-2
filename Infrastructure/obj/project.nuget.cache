@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "JKkYnXXytzc=",
+  "success": false,
+  "projectFilePath": "/Users/bacelar/Projects/Coding Challenge/VtexCoding/Infrastructure/Infrastructure.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1301",
+      "level": "Error",
+      "message": "Não é possível carregar o índice de serviço para a origem https://main-053131491888.d.codeartifact.us-east-1.amazonaws.com/nuget/nuget/v3/index.json.\n  Response status code does not indicate success: 401 (Unauthorized).",
+      "libraryId": "Microsoft.Data.Sqlite"
+    }
+  ]
+}
